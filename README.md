@@ -1,3 +1,7 @@
+> **Original project:** [justtestingafewthings/pwnagetool](https://github.com/justtestingafewthings/pwnagetool) by **justtestingafewthings**.
+> **This copy:** preserved and maintained by **Hamedo Dev (حميدو ديف)**, taken at upstream commit 5cb0e2a9ad5f (23 December 2026).
+> Licensed GPL-3.0; `LICENSE` is untouched and every file below is unmodified apart from this notice.
+
 # pwnagetool
 
 ```
